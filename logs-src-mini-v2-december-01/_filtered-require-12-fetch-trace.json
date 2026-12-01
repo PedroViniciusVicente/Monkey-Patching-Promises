@@ -1,0 +1,22 @@
+[
+  {
+    "internalId": null,
+    "functionName": "<anonymous>",
+    "line": 4,
+    "column": 23,
+    "file": "/home/pedroubuntu/Desktop/monkey_patching_projects/projects/micro-benchmarks/core_modules_promises/require-12-fetch.js",
+    "triggerAsyncId": 1,
+    "type": "Promise.then",
+    "stackDepth": 2
+  },
+  {
+    "internalId": null,
+    "functionName": "<anonymous>",
+    "line": 5,
+    "column": 28,
+    "file": "/home/pedroubuntu/Desktop/monkey_patching_projects/projects/micro-benchmarks/core_modules_promises/require-12-fetch.js",
+    "triggerAsyncId": 1,
+    "type": "webstreams.ReadableStreamDefaultReader.read",
+    "stackDepth": 4
+  }
+]

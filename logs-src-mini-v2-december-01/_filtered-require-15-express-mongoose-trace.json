@@ -1,0 +1,72 @@
+[
+  {
+    "internalId": null,
+    "functionName": "<anonymous>",
+    "line": 5,
+    "column": 20,
+    "file": "/home/pedroubuntu/Desktop/monkey_patching_projects/projects/micro-benchmarks/core_modules_promises/require-15-express-mongoose.js",
+    "triggerAsyncId": 1,
+    "type": "Promise.then",
+    "stackDepth": 1
+  },
+  {
+    "internalId": null,
+    "functionName": "<anonymous>",
+    "line": 7,
+    "column": 27,
+    "file": "/home/pedroubuntu/Desktop/monkey_patching_projects/projects/micro-benchmarks/core_modules_promises/require-15-express-mongoose.js",
+    "triggerAsyncId": 1,
+    "type": "Promise.then",
+    "stackDepth": 3
+  },
+  {
+    "internalId": null,
+    "functionName": "<anonymous>",
+    "line": 7,
+    "column": 27,
+    "file": "/home/pedroubuntu/Desktop/monkey_patching_projects/projects/micro-benchmarks/core_modules_promises/require-15-express-mongoose.js",
+    "triggerAsyncId": 16,
+    "type": "Promise.then",
+    "stackDepth": 3
+  },
+  {
+    "internalId": null,
+    "functionName": "<anonymous>",
+    "line": 7,
+    "column": 27,
+    "file": "/home/pedroubuntu/Desktop/monkey_patching_projects/projects/micro-benchmarks/core_modules_promises/require-15-express-mongoose.js",
+    "triggerAsyncId": 17,
+    "type": "Promise.then",
+    "stackDepth": 3
+  },
+  {
+    "internalId": null,
+    "functionName": "<anonymous>",
+    "line": 18,
+    "column": 23,
+    "file": "/home/pedroubuntu/Desktop/monkey_patching_projects/projects/micro-benchmarks/core_modules_promises/require-15-express-mongoose.js",
+    "triggerAsyncId": 1,
+    "type": "Promise.then",
+    "stackDepth": 2
+  },
+  {
+    "internalId": null,
+    "functionName": "<anonymous>",
+    "line": 19,
+    "column": 27,
+    "file": "/home/pedroubuntu/Desktop/monkey_patching_projects/projects/micro-benchmarks/core_modules_promises/require-15-express-mongoose.js",
+    "triggerAsyncId": 1,
+    "type": "webstreams.ReadableStreamDefaultReader.read",
+    "stackDepth": 4
+  },
+  {
+    "internalId": null,
+    "functionName": "<anonymous>",
+    "line": 22,
+    "column": 20,
+    "file": "/home/pedroubuntu/Desktop/monkey_patching_projects/projects/micro-benchmarks/core_modules_promises/require-15-express-mongoose.js",
+    "triggerAsyncId": 1,
+    "type": "Promise.then",
+    "stackDepth": 1
+  }
+]
