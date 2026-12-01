@@ -74,3 +74,11 @@ node src_mini/cli.js \
     --test-command "node 11-zlib.mjs" \
     --output "./logs-src-mini-november-17/11-zlib-trace.jsonl"
 ```
+
+Docker
+```bash
+docker run -d \
+  --name mongodb \
+  -p 27017:27017 \
+  mongo:latest
+```

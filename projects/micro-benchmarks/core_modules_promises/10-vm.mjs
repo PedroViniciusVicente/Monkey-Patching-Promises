@@ -1,4 +1,4 @@
-import vm from 'node:vm'; // https://nodejs.org/api/vm.html#moduleevaluateoptions
+import vm from 'node:vm'; // https://nodejs.org/api/vm.html#moduleevaluateoptions // node --experimental-vm-modules 10-vm.mjs
 
 const module = new vm.SyntheticModule(
   ['value'],

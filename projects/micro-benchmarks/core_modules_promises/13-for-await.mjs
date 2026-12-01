@@ -1,0 +1,7 @@
+import { Readable } from 'node:stream'; // https://nodejs.org/api/stream.html#streamreadablefromiterable-options
+
+const stream = Readable.from(['Hello, ', 'world using ', 'for await\n']);
+
+for await (const chunk of stream) { // [returns promise: for await]
+    process.stdout.write(chunk);
+}
