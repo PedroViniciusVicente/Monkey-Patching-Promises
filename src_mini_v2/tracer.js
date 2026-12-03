@@ -124,7 +124,7 @@ function runInContext(id, fn, thisArg, args) {
 // ---------------------------------------------------------------------------
 function begin({ type, origin, triggerAsyncId }) {
   const stack = captureStack();
-  if (!isUserInitiated(stack)) return null;
+  // if (!isUserInitiated(stack)) return null;
 
   const record = {
     pid: process.pid,
